@@ -1519,7 +1519,7 @@ table.monthly-table td.ytd-cell {
 
       <div class="sub-section-hd">
         <span class="sub-section-title">Сравнение с бенчмарками</span>
-        <span class="card-sub">Alpha = Доходность Core-6 &minus; Бенчмарк &middot; Time-Weighted</span>
+        <span class="card-sub" id="benchSub">Весь период (All-Time) &middot; Alpha = Доходность Core-6 &minus; Бенчмарк &middot; Time-Weighted</span>
       </div>
       <div class="table-wrap">
         <table class="data-table" id="benchTable">
@@ -1708,7 +1708,7 @@ table.monthly-table td.ytd-cell {
 (() => {
   "use strict";
 
-  const INITIAL_FUND_DATA = {"schema_version":1,"brand":"CORE-6","strategy_name":"Core-6 DeFi BoundAct v2 (VT12)","mode":"dry_run","is_paper":true,"status":"ACTIVE","updated_utc":"2026-12-23T14:28:37Z","inception_date":"2026-12-23","initial_capital_usd":100000.0,"target_vol_pct":12.0,"kpis":{"total_nav_usd":100000.0,"net_pnl_usd":0.0,"nav_per_share":100.0,"total_return_pct":0.0,"cagr_pct":null,"max_drawdown_pct":0.0,"current_drawdown_pct":0.0,"annualized_vol_pct":null,"sharpe_ratio":null,"win_days_pct":null,"best_day_pct":null,"worst_day_pct":null,"gross_weight_pct":0.0,"gross_usd":0.0,"margin_zone":"GREEN","trading_days":0},"capital_structure":{"lending_protocol":"fluid","lending_usd":75000.0,"lending_pct":75.0,"lending_rate":null,"lending_est_apy_pct":null,"hl_margin_usd":25000.0,"hl_margin_pct":25.0,"free_cross_usd":25000.0,"free_cross_pct":25.0,"ramp_day":1,"first_trade_done":false,"last_rebalance_ny_date":null,"last_watchdog_utc":null},"attribution":{"net_pnl_usd":0.0,"trading_pnl_usd":0.0,"lending_yield_usd":0.0,"funding_usd":0.0,"fees_usd":0.0,"total_volume_usd":0.0,"total_trades":0,"avg_slip_bps":null},"locks":{"tlt_funding_blocked":false,"tlt_watchdog_lock":false,"deleverage_lock":false,"kill_switch":false},"signals":{"btc":0.0,"s15":0.0,"s25":0.0,"s26":0.0,"gld":0.0,"xlu_tlt":0.0},"positions":[{"coin":"BTC","label":"Bitcoin","cur_w_pct":0.0,"tgt_w_pct":0.0,"notional_usd":0.0,"szi":0.0,"entry_px":0.0,"mark_px":0.0,"upnl_usd":0.0,"upnl_pct":0.0,"mode":"—","is_isolated":false},{"coin":"xyz:XYZ100","label":"Nasdaq-100","cur_w_pct":0.0,"tgt_w_pct":0.0,"notional_usd":0.0,"szi":0.0,"entry_px":0.0,"mark_px":0.0,"upnl_usd":0.0,"upnl_pct":0.0,"mode":"—","is_isolated":false},{"coin":"xyz:GOLD","label":"Gold","cur_w_pct":0.0,"tgt_w_pct":0.0,"notional_usd":0.0,"szi":0.0,"entry_px":0.0,"mark_px":0.0,"upnl_usd":0.0,"upnl_pct":0.0,"mode":"—","is_isolated":false},{"coin":"xyz:TLT","label":"US 20Y Treasury","cur_w_pct":0.0,"tgt_w_pct":0.0,"notional_usd":0.0,"szi":0.0,"entry_px":0.0,"mark_px":0.0,"upnl_usd":0.0,"upnl_pct":0.0,"mode":"—","is_isolated":false}],"series":[],"benchmarks_summary":[{"id":"fund","name":"Core-6 VT12","color":"#10b981","total_return_pct":0.0,"cagr_pct":null,"ann_vol_pct":null,"sharpe":null,"max_dd_pct":0.0,"alpha_pct":null},{"id":"btc","name":"BTC","color":"#f59e0b","total_return_pct":null,"cagr_pct":null,"ann_vol_pct":null,"sharpe":null,"max_dd_pct":null,"alpha_pct":null},{"id":"qqq","name":"QQQ","color":"#06b6d4","total_return_pct":null,"cagr_pct":null,"ann_vol_pct":null,"sharpe":null,"max_dd_pct":null,"alpha_pct":null},{"id":"fluid","name":"Fluid Lending","color":"#a855f7","total_return_pct":null,"cagr_pct":null,"ann_vol_pct":null,"sharpe":null,"max_dd_pct":null,"alpha_pct":null}],"monthly_returns":[],"trades":[]};
+  const INITIAL_FUND_DATA = {"schema_version":1,"brand":"CORE-6","strategy_name":"Core-6 DeFi BoundAct v2 (VT12)","mode":"dry_run","is_paper":true,"status":"ACTIVE","updated_utc":"2026-12-23T16:05:28Z","inception_date":"2026-12-23","initial_capital_usd":100000.0,"target_vol_pct":12.0,"kpis":{"total_nav_usd":99998.879,"net_pnl_usd":-1.121,"nav_per_share":99.998879,"total_return_pct":-0.0011,"cagr_pct":null,"max_drawdown_pct":-0.0011,"current_drawdown_pct":-0.0011,"annualized_vol_pct":null,"sharpe_ratio":null,"win_days_pct":0.0,"best_day_pct":-0.0011,"worst_day_pct":-0.0011,"gross_weight_pct":3.6479,"gross_usd":3647.8094,"margin_zone":"GREEN","trading_days":1},"capital_structure":{"lending_protocol":"fluid","lending_usd":75000.0,"lending_pct":75.0008,"lending_rate":1.145017,"lending_est_apy_pct":null,"hl_margin_usd":24998.879,"hl_margin_pct":24.9992,"free_cross_usd":24998.879,"free_cross_pct":24.9992,"ramp_day":2,"first_trade_done":true,"last_rebalance_ny_date":"2026-12-23","last_watchdog_utc":null},"attribution":{"net_pnl_usd":-1.121,"trading_pnl_usd":-0.7926,"lending_yield_usd":0.0,"funding_usd":0.0,"fees_usd":0.3284,"total_volume_usd":3648.602,"total_trades":1,"avg_slip_bps":0.0},"locks":{"tlt_funding_blocked":false,"tlt_watchdog_lock":false,"deleverage_lock":false,"kill_switch":false},"signals":{"btc":0.0,"s15":1.0,"s25":0.0,"s26":0.0,"gld":0.0,"xlu_tlt":0.0},"positions":[{"coin":"BTC","label":"Bitcoin","cur_w_pct":0.0,"tgt_w_pct":0.0,"notional_usd":0.0,"szi":0.0,"entry_px":0.0,"mark_px":0.0,"upnl_usd":0.0,"upnl_pct":0.0,"mode":"—","is_isolated":false},{"coin":"xyz:XYZ100","label":"Nasdaq-100","cur_w_pct":3.6479,"tgt_w_pct":10.9612,"notional_usd":3647.8094,"szi":0.1321,"entry_px":27620.0,"mark_px":27614.0,"upnl_usd":-0.7926,"upnl_pct":-0.0217,"mode":"Cross 10x","is_isolated":false},{"coin":"xyz:GOLD","label":"Gold","cur_w_pct":0.0,"tgt_w_pct":0.0,"notional_usd":0.0,"szi":0.0,"entry_px":0.0,"mark_px":0.0,"upnl_usd":0.0,"upnl_pct":0.0,"mode":"—","is_isolated":false},{"coin":"xyz:TLT","label":"US 20Y Treasury","cur_w_pct":0.0,"tgt_w_pct":0.0,"notional_usd":0.0,"szi":0.0,"entry_px":0.0,"mark_px":0.0,"upnl_usd":0.0,"upnl_pct":0.0,"mode":"—","is_isolated":false}],"series":[{"date":"2026-12-23","nav_usd":99998.879,"nav_per_share":99.998879,"fund_index_usd":99998.879,"fund_ret_pct":-0.0011,"drawdown_pct":-0.0011,"btc_index_usd":100000.0,"btc_ret_pct":0.0,"qqq_index_usd":100000.0,"qqq_ret_pct":0.0,"fluid_index_usd":100000.0,"fluid_ret_pct":0.0}],"benchmarks_summary":[{"id":"fund","name":"Core-6 VT12","color":"#10b981","total_return_pct":-0.0011,"cagr_pct":null,"ann_vol_pct":null,"sharpe":null,"max_dd_pct":-0.0011,"alpha_pct":null},{"id":"btc","name":"BTC","color":"#f59e0b","total_return_pct":0.0,"cagr_pct":null,"ann_vol_pct":null,"sharpe":null,"max_dd_pct":0.0,"alpha_pct":-0.0011},{"id":"qqq","name":"QQQ","color":"#06b6d4","total_return_pct":0.0,"cagr_pct":null,"ann_vol_pct":null,"sharpe":null,"max_dd_pct":0.0,"alpha_pct":-0.0011},{"id":"fluid","name":"Fluid Lending","color":"#a855f7","total_return_pct":0.0,"cagr_pct":null,"ann_vol_pct":null,"sharpe":null,"max_dd_pct":0.0,"alpha_pct":-0.0011}],"monthly_returns":[{"year":2026,"months":{"1":null,"2":null,"3":null,"4":null,"5":null,"6":null,"7":null,"8":null,"9":null,"10":null,"11":null,"12":-0.0011},"ytd":-0.0011}],"trades":[{"ts_utc":"2026-12-23T16:05:28.392647+00:00","job":"rebalance","coin":"xyz:XYZ100","side":"BUY","sz":0.1321,"fill_px":27620.0,"notional_usd":3648.602,"slip_bps":0.0,"fee_usd":0.328374}]};
 
   const BENCH_META = {
     btc:   { id: "btc",   label: "BTC",           short: "BTC",   color: "#f59e0b", dash: "5 3", indexKey: "btc_index_usd",   retKey: "btc_ret_pct" },
@@ -2510,6 +2510,20 @@ table.monthly-table td.ytd-cell {
       return;
     }
 
+    const benchSub = document.getElementById("benchSub");
+    if (benchSub) {
+      const pTag = uiState.period === "ALL" ? "Весь период (All-Time)" : ("Весь период (All-Time; график: " + uiState.period + ")");
+      benchSub.textContent = pTag + " · Alpha = Доходность Core-6 − Бенчмарк · Time-Weighted";
+    }
+    const fluidPill = document.querySelector('#benchToggles .bench-pill[data-bench="fluid"]');
+    const protoRaw = String(((d.capital_structure || {}).lending_protocol) || "fluid").toLowerCase();
+    const isSky = protoRaw.indexOf("sky") !== -1 || protoRaw.indexOf("susds") !== -1;
+    BENCH_META.fluid.label = isSky ? "Sky sUSDS" : "Fluid Lending";
+    BENCH_META.fluid.short = isSky ? "Sky" : "Fluid";
+    if (fluidPill) {
+      fluidPill.innerHTML = '<span class="dot"></span>' + esc(BENCH_META.fluid.short);
+    }
+
     body.innerHTML = rows.map((r) => {
       const id = String(r.id || "").toLowerCase();
       const isFund = id === "fund";
@@ -2688,7 +2702,7 @@ table.monthly-table td.ytd-cell {
       { lbl: "Gross Exposure",          val: fmtUsd(grossUsd, 2), sub: fmtPct(grossPct, 2) + " плечо",   cls: "" },
       { lbl: "Ramp Day",                val: rampDay !== null ? ("День " + Math.round(rampDay)) : "—", sub: "Первая сделка: " + (firstTrade ? "да" : "нет"), cls: "" },
       { lbl: "Margin Zone",             val: zone, sub: "Ребаланс: " + lastReb, cls: zoneClass(zone) },
-      { lbl: "Fluid Rate / Est. APY",   val: rate !== null && rate > 0 ? rate.toFixed(6) : "—", sub: apy !== null ? ("Est. APY: " + fmtPct(apy, 2)) : "Est. APY: —", cls: "" },
+      { lbl: (proto.indexOf("SKY") !== -1 || proto.indexOf("SUSDS") !== -1 ? "Sky" : "Fluid") + " Rate / Est. APY", val: rate !== null && rate > 0 ? rate.toFixed(6) : "—", sub: apy !== null ? ("Est. APY: " + fmtPct(apy, 2)) : "Est. APY: —", cls: "" },
       { lbl: "Последний Watchdog",      val: lastWd, sub: "NY Date: " + lastReb, cls: "txt-sec" }
     ];
 
