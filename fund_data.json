@@ -5,47 +5,47 @@
   "mode": "dry_run",
   "is_paper": true,
   "status": "ACTIVE",
-  "updated_utc": "2026-12-23T16:06:29Z",
+  "updated_utc": "2026-12-23T16:10:08Z",
   "inception_date": "2026-12-23",
   "initial_capital_usd": 100000.0,
   "target_vol_pct": 12.0,
   "kpis": {
-    "total_nav_usd": 99999.9358,
-    "net_pnl_usd": -0.0642,
-    "nav_per_share": 99.999936,
-    "total_return_pct": -0.0001,
+    "total_nav_usd": 99999.2087,
+    "net_pnl_usd": -0.7913,
+    "nav_per_share": 99.999209,
+    "total_return_pct": -0.0008,
     "cagr_pct": null,
-    "max_drawdown_pct": -0.0001,
-    "current_drawdown_pct": -0.0001,
+    "max_drawdown_pct": -0.0008,
+    "current_drawdown_pct": -0.0008,
     "annualized_vol_pct": null,
     "sharpe_ratio": null,
     "win_days_pct": 0.0,
-    "best_day_pct": -0.0001,
-    "worst_day_pct": -0.0001,
-    "gross_weight_pct": 3.6489,
-    "gross_usd": 3648.8662,
+    "best_day_pct": -0.0008,
+    "worst_day_pct": -0.0008,
+    "gross_weight_pct": 3.6481,
+    "gross_usd": 3648.0736,
     "margin_zone": "GREEN",
     "trading_days": 1
   },
   "capital_structure": {
     "lending_protocol": "fluid",
-    "lending_usd": 75000.0,
-    "lending_pct": 75.0,
-    "lending_rate": 1.145017,
+    "lending_usd": 75000.0655,
+    "lending_pct": 75.0007,
+    "lending_rate": 1.145018,
     "lending_est_apy_pct": null,
-    "hl_margin_usd": 24999.9358,
-    "hl_margin_pct": 25.0,
-    "free_cross_usd": 24999.9358,
-    "free_cross_pct": 25.0,
+    "hl_margin_usd": 24999.1432,
+    "hl_margin_pct": 24.9993,
+    "free_cross_usd": 24999.1432,
+    "free_cross_pct": 24.9993,
     "ramp_day": 2,
     "first_trade_done": true,
     "last_rebalance_ny_date": "2026-12-23",
-    "last_watchdog_utc": "2026-12-23T16:06:29.265270+00:00"
+    "last_watchdog_utc": "2026-12-23T16:10:08.178109+00:00"
   },
   "attribution": {
-    "net_pnl_usd": -0.0642,
-    "trading_pnl_usd": 0.2642,
-    "lending_yield_usd": 0.0,
+    "net_pnl_usd": -0.7913,
+    "trading_pnl_usd": -0.5284,
+    "lending_yield_usd": 0.0655,
     "funding_usd": 0.0,
     "fees_usd": 0.3284,
     "total_volume_usd": 3648.602,
@@ -84,14 +84,14 @@
     {
       "coin": "xyz:XYZ100",
       "label": "Nasdaq-100",
-      "cur_w_pct": 3.6489,
+      "cur_w_pct": 3.6481,
       "tgt_w_pct": 10.9612,
-      "notional_usd": 3648.8662,
+      "notional_usd": 3648.0736,
       "szi": 0.1321,
       "entry_px": 27620.0,
-      "mark_px": 27622.0,
-      "upnl_usd": 0.2642,
-      "upnl_pct": 0.0072,
+      "mark_px": 27616.0,
+      "upnl_usd": -0.5284,
+      "upnl_pct": -0.0145,
       "mode": "Cross 10x",
       "is_isolated": false
     },
@@ -127,11 +127,11 @@
   "series": [
     {
       "date": "2026-12-23",
-      "nav_usd": 99999.9358,
-      "nav_per_share": 99.999936,
-      "fund_index_usd": 99999.9358,
-      "fund_ret_pct": -0.0001,
-      "drawdown_pct": -0.0001,
+      "nav_usd": 99999.2087,
+      "nav_per_share": 99.999209,
+      "fund_index_usd": 99999.2087,
+      "fund_ret_pct": -0.0008,
+      "drawdown_pct": -0.0008,
       "btc_index_usd": 100000.0,
       "btc_ret_pct": 0.0,
       "qqq_index_usd": 100000.0,
@@ -145,11 +145,11 @@
       "id": "fund",
       "name": "Core-6 VT12",
       "color": "#10b981",
-      "total_return_pct": -0.0001,
+      "total_return_pct": -0.0008,
       "cagr_pct": null,
       "ann_vol_pct": null,
       "sharpe": null,
-      "max_dd_pct": -0.0001,
+      "max_dd_pct": -0.0008,
       "alpha_pct": null
     },
     {
@@ -161,7 +161,7 @@
       "ann_vol_pct": null,
       "sharpe": null,
       "max_dd_pct": 0.0,
-      "alpha_pct": -0.0001
+      "alpha_pct": -0.0008
     },
     {
       "id": "qqq",
@@ -172,7 +172,7 @@
       "ann_vol_pct": null,
       "sharpe": null,
       "max_dd_pct": 0.0,
-      "alpha_pct": -0.0001
+      "alpha_pct": -0.0008
     },
     {
       "id": "fluid",
@@ -183,7 +183,7 @@
       "ann_vol_pct": null,
       "sharpe": null,
       "max_dd_pct": 0.0,
-      "alpha_pct": -0.0001
+      "alpha_pct": -0.0008
     }
   ],
   "monthly_returns": [
@@ -201,9 +201,9 @@
         "9": null,
         "10": null,
         "11": null,
-        "12": -0.0001
+        "12": -0.0008
       },
-      "ytd": -0.0001
+      "ytd": -0.0008
     }
   ],
   "trades": [
