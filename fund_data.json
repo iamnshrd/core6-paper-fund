@@ -5,48 +5,48 @@
   "mode": "dry_run",
   "is_paper": true,
   "status": "ACTIVE",
-  "updated_utc": "2026-12-23T20:10:00Z",
+  "updated_utc": "2026-12-24T00:10:01Z",
   "inception_date": "2026-12-23",
   "initial_capital_usd": 100000.0,
   "target_vol_pct": 12.0,
   "kpis": {
-    "total_nav_usd": 100021.3949,
-    "net_pnl_usd": 21.3949,
-    "nav_per_share": 100.021395,
-    "total_return_pct": 0.0214,
+    "total_nav_usd": 100037.3559,
+    "net_pnl_usd": 37.3559,
+    "nav_per_share": 100.037356,
+    "total_return_pct": 0.0374,
     "cagr_pct": null,
     "max_drawdown_pct": 0.0,
     "current_drawdown_pct": 0.0,
     "annualized_vol_pct": null,
     "sharpe_ratio": null,
     "win_days_pct": 100.0,
-    "best_day_pct": 0.0214,
-    "worst_day_pct": 0.0214,
-    "gross_weight_pct": 3.6678,
-    "gross_usd": 3668.5491,
+    "best_day_pct": 0.0374,
+    "worst_day_pct": 0.0374,
+    "gross_weight_pct": 3.6814,
+    "gross_usd": 3682.8159,
     "margin_zone": "GREEN",
     "trading_days": 1
   },
   "capital_structure": {
     "lending_protocol": "fluid",
-    "lending_usd": 75001.6375,
-    "lending_pct": 74.9856,
-    "lending_rate": 1.145042,
+    "lending_usd": 75003.2096,
+    "lending_pct": 74.9752,
+    "lending_rate": 1.145066,
     "lending_est_apy_pct": null,
-    "hl_margin_usd": 25019.7574,
-    "hl_margin_pct": 25.0144,
-    "free_cross_usd": 25019.7574,
-    "free_cross_pct": 25.0144,
+    "hl_margin_usd": 25034.1463,
+    "hl_margin_pct": 25.0248,
+    "free_cross_usd": 25034.1463,
+    "free_cross_pct": 25.0248,
     "ramp_day": 2,
     "first_trade_done": true,
     "last_rebalance_ny_date": "2026-12-23",
-    "last_watchdog_utc": "2026-12-23T20:10:00.761554+00:00"
+    "last_watchdog_utc": "2026-12-24T00:10:01.912002+00:00"
   },
   "attribution": {
-    "net_pnl_usd": 21.3949,
-    "trading_pnl_usd": 19.9472,
-    "lending_yield_usd": 1.6375,
-    "funding_usd": 0.1386,
+    "net_pnl_usd": 37.3559,
+    "trading_pnl_usd": 34.2139,
+    "lending_yield_usd": 3.2096,
+    "funding_usd": 0.2608,
     "fees_usd": 0.3284,
     "total_volume_usd": 3648.602,
     "total_trades": 1,
@@ -84,14 +84,14 @@
     {
       "coin": "xyz:XYZ100",
       "label": "Nasdaq-100",
-      "cur_w_pct": 3.6678,
+      "cur_w_pct": 3.6814,
       "tgt_w_pct": 10.9612,
-      "notional_usd": 3668.5491,
+      "notional_usd": 3682.8159,
       "szi": 0.1321,
       "entry_px": 27620.0,
-      "mark_px": 27771.0,
-      "upnl_usd": 19.9471,
-      "upnl_pct": 0.5467,
+      "mark_px": 27879.0,
+      "upnl_usd": 34.2139,
+      "upnl_pct": 0.9377,
       "mode": "Cross 10x",
       "is_isolated": false
     },
@@ -127,10 +127,10 @@
   "series": [
     {
       "date": "2026-12-23",
-      "nav_usd": 100021.3949,
-      "nav_per_share": 100.021395,
-      "fund_index_usd": 100021.3949,
-      "fund_ret_pct": 0.0214,
+      "nav_usd": 100037.3559,
+      "nav_per_share": 100.037356,
+      "fund_index_usd": 100037.3559,
+      "fund_ret_pct": 0.0374,
       "drawdown_pct": 0.0,
       "btc_index_usd": 100000.0,
       "btc_ret_pct": 0.0,
@@ -145,7 +145,7 @@
       "id": "fund",
       "name": "Core-6 VT12",
       "color": "#10b981",
-      "total_return_pct": 0.0214,
+      "total_return_pct": 0.0374,
       "cagr_pct": null,
       "ann_vol_pct": null,
       "sharpe": null,
@@ -161,7 +161,7 @@
       "ann_vol_pct": null,
       "sharpe": null,
       "max_dd_pct": 0.0,
-      "alpha_pct": 0.0214
+      "alpha_pct": 0.0374
     },
     {
       "id": "qqq",
@@ -172,7 +172,7 @@
       "ann_vol_pct": null,
       "sharpe": null,
       "max_dd_pct": 0.0,
-      "alpha_pct": 0.0214
+      "alpha_pct": 0.0374
     },
     {
       "id": "fluid",
@@ -183,7 +183,7 @@
       "ann_vol_pct": null,
       "sharpe": null,
       "max_dd_pct": 0.0,
-      "alpha_pct": 0.0214
+      "alpha_pct": 0.0374
     }
   ],
   "monthly_returns": [
@@ -201,9 +201,9 @@
         "9": null,
         "10": null,
         "11": null,
-        "12": 0.0214
+        "12": 0.0374
       },
-      "ytd": 0.0214
+      "ytd": 0.0374
     }
   ],
   "trades": [
