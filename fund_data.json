@@ -5,48 +5,48 @@
   "mode": "dry_run",
   "is_paper": true,
   "status": "ACTIVE",
-  "updated_utc": "2026-12-25T04:10:00Z",
+  "updated_utc": "2026-12-25T08:10:00Z",
   "inception_date": "2026-12-23",
   "initial_capital_usd": 100000.0,
   "target_vol_pct": 12.0,
   "kpis": {
-    "total_nav_usd": 100055.8371,
-    "net_pnl_usd": 55.8371,
-    "nav_per_share": 100.055837,
-    "total_return_pct": 0.0558,
+    "total_nav_usd": 100053.2872,
+    "net_pnl_usd": 53.2872,
+    "nav_per_share": 100.053287,
+    "total_return_pct": 0.0533,
     "cagr_pct": null,
-    "max_drawdown_pct": 0.0,
-    "current_drawdown_pct": 0.0,
+    "max_drawdown_pct": -0.0025,
+    "current_drawdown_pct": -0.0025,
     "annualized_vol_pct": null,
     "sharpe_ratio": null,
-    "win_days_pct": 100.0,
+    "win_days_pct": 66.6667,
     "best_day_pct": 0.0351,
-    "worst_day_pct": 0.0207,
-    "gross_weight_pct": 10.6461,
-    "gross_usd": 10651.998,
+    "worst_day_pct": -0.0025,
+    "gross_weight_pct": 10.6425,
+    "gross_usd": 10648.188,
     "margin_zone": "GREEN",
-    "trading_days": 2
+    "trading_days": 3
   },
   "capital_structure": {
     "lending_protocol": "fluid",
-    "lending_usd": 75013.8023,
-    "lending_pct": 74.9719,
-    "lending_rate": 1.145228,
-    "lending_est_apy_pct": 4.5728,
-    "hl_margin_usd": 25042.0347,
-    "hl_margin_pct": 25.0281,
-    "free_cross_usd": 25042.0347,
-    "free_cross_pct": 25.0281,
+    "lending_usd": 75015.2291,
+    "lending_pct": 74.9753,
+    "lending_rate": 1.14525,
+    "lending_est_apy_pct": 4.5412,
+    "hl_margin_usd": 25038.0581,
+    "hl_margin_pct": 25.0247,
+    "free_cross_usd": 25038.0581,
+    "free_cross_pct": 25.0247,
     "ramp_day": 3,
     "first_trade_done": true,
     "last_rebalance_ny_date": "2026-12-24",
-    "last_watchdog_utc": "2026-12-25T04:10:00.884961+00:00"
+    "last_watchdog_utc": "2026-12-25T08:10:00.903322+00:00"
   },
   "attribution": {
-    "net_pnl_usd": 55.8371,
-    "trading_pnl_usd": 40.9163,
-    "lending_yield_usd": 13.8024,
-    "funding_usd": 2.0734,
+    "net_pnl_usd": 53.2872,
+    "trading_pnl_usd": 37.1063,
+    "lending_yield_usd": 15.2291,
+    "funding_usd": 1.9068,
     "fees_usd": 0.955,
     "total_volume_usd": 10611.0817,
     "total_trades": 2,
@@ -84,14 +84,14 @@
     {
       "coin": "xyz:XYZ100",
       "label": "Nasdaq-100",
-      "cur_w_pct": 10.6461,
+      "cur_w_pct": 10.6425,
       "tgt_w_pct": 15.9714,
-      "notional_usd": 10651.998,
+      "notional_usd": 10648.188,
       "szi": 0.381,
       "entry_px": 27850.608136,
-      "mark_px": 27958.0,
-      "upnl_usd": 40.9163,
-      "upnl_pct": 0.3856,
+      "mark_px": 27948.0,
+      "upnl_usd": 37.1063,
+      "upnl_pct": 0.3497,
       "mode": "Cross 10x",
       "is_isolated": false
     },
@@ -152,6 +152,20 @@
       "qqq_ret_pct": 1.2457,
       "fluid_index_usd": 100018.4031,
       "fluid_ret_pct": 0.0184
+    },
+    {
+      "date": "2026-12-25",
+      "nav_usd": 100053.2872,
+      "nav_per_share": 100.053287,
+      "fund_index_usd": 100053.2872,
+      "fund_ret_pct": 0.0533,
+      "drawdown_pct": -0.0025,
+      "btc_index_usd": 106712.4284,
+      "btc_ret_pct": 6.7124,
+      "qqq_index_usd": 101209.5314,
+      "qqq_ret_pct": 1.2095,
+      "fluid_index_usd": 100020.3055,
+      "fluid_ret_pct": 0.0203
     }
   ],
   "benchmarks_summary": [
@@ -159,45 +173,45 @@
       "id": "fund",
       "name": "Core-6 VT12",
       "color": "#10b981",
-      "total_return_pct": 0.0558,
+      "total_return_pct": 0.0533,
       "cagr_pct": null,
       "ann_vol_pct": null,
       "sharpe": null,
-      "max_dd_pct": 0.0,
+      "max_dd_pct": -0.0025,
       "alpha_pct": null
     },
     {
       "id": "btc",
       "name": "BTC",
       "color": "#f59e0b",
-      "total_return_pct": 5.4059,
+      "total_return_pct": 6.7124,
       "cagr_pct": null,
       "ann_vol_pct": null,
       "sharpe": null,
       "max_dd_pct": 0.0,
-      "alpha_pct": -5.35
+      "alpha_pct": -6.6591
     },
     {
       "id": "qqq",
       "name": "QQQ",
       "color": "#06b6d4",
-      "total_return_pct": 1.2457,
+      "total_return_pct": 1.2095,
       "cagr_pct": null,
       "ann_vol_pct": null,
       "sharpe": null,
-      "max_dd_pct": 0.0,
-      "alpha_pct": -1.1899
+      "max_dd_pct": -0.0358,
+      "alpha_pct": -1.1562
     },
     {
       "id": "fluid",
       "name": "Fluid Lending",
       "color": "#a855f7",
-      "total_return_pct": 0.0184,
+      "total_return_pct": 0.0203,
       "cagr_pct": null,
       "ann_vol_pct": null,
       "sharpe": null,
       "max_dd_pct": 0.0,
-      "alpha_pct": 0.0374
+      "alpha_pct": 0.033
     }
   ],
   "monthly_returns": [
@@ -215,9 +229,9 @@
         "9": null,
         "10": null,
         "11": null,
-        "12": 0.0558
+        "12": 0.0533
       },
-      "ytd": 0.0558
+      "ytd": 0.0533
     }
   ],
   "trades": [
